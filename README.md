@@ -636,3 +636,8 @@ MIT — [KunjShah95](https://github.com/KunjShah95)
 </p>
 
 Built by [Kunj Shah](https://kunjshah.in). More projects and case studies: [kunjshah.in/projects](https://kunjshah.in/projects).
+
+---
+Built by [Kunj Shah](https://kunjshah.in), AI engineer in Ahmedabad.
+[See the shipped-project portfolio and 138+ merged PRs (67 public)](https://kunjshah.in/proof-of-work).
+Available for [fixed-scope AI agent projects](https://kunjshah.in/hire-ai-agent-developer).
