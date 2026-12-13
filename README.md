@@ -639,5 +639,5 @@ Built by [Kunj Shah](https://kunjshah.in). More projects and case studies: [kunj
 
 ---
 Built by [Kunj Shah](https://kunjshah.in), AI engineer in Ahmedabad.
-[See the shipped-project portfolio and 138+ merged PRs (67 public)](https://kunjshah.in/proof-of-work).
+[See the shipped-project portfolio and 164+ merged PRs (74 public)](https://kunjshah.in/proof-of-work).
 Available for [fixed-scope AI agent projects](https://kunjshah.in/hire-ai-agent-developer).
